@@ -1,0 +1,56 @@
+@main-color:white;
+@secondary-color:black;
+@hover-bg:lightgray;
+@padding-small:5px;
+@padding-medium:10px;
+@border-radius:10px;
+@border: 1px solid;
+
+a{
+  text-decoration: none;
+  color: @main-color;
+  padding: @padding-medium;
+}
+.menu {
+     a:hover{
+  background-color: @hover-bg;
+  color: @secondary-color;}
+}
+.product{
+  width: 60%;
+  margin:auto;
+  height: 69%;
+  border-right: @border;
+  border-left: @border;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  color: @main-color;
+}
+.shirt{
+  width: 125px;
+  overflow: hidden;
+}
+.buy{
+  display: flex;
+  justify-content: space-between;
+  flex-direction: column;
+  align-items: center;
+}
+.another{
+  display: flex;
+  justify-content: center;
+  padding: @padding-medium;
+  flex-direction: column;
+  align-items: center;
+}
+a{
+  border: @border;
+  padding: @padding-medium;
+  border-radius: @border-radius;
+  margin: @padding-small;
+}
+footer{
+  text-align: center;
+  color: @main-color
+}
