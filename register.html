@@ -1,0 +1,45 @@
+<!DOCTYPE html>
+<html lang="en" dir="rtl">
+    <head>
+        <meta charset="UTF-8">
+        <title>دانشگاه تهران</title>
+        <link rel="icon" type="image/x-icon" href="assets/media/favicon.ico">
+        <link rel="stylesheet" href="assets/css/style.css">
+    </head>
+    <body>
+    <form action="https://api.ziadiparast.ir/legacy/test/form.php" method="post" enctype="multipart/form-data">
+        <div id="a">
+        <label for="first_name"> نام</label>
+        <input type="text" name="first_name" id="first_name" pattern="\D [a-zA-Z]" required>
+        </div>
+        <div id="c">
+        <label for="last_name">نام خانوادگی</label>
+        <input type="text" name="last_name" id="last_name" pattern="\D [a-zA-Z]" required>
+        </div>
+        <div id="d">
+        <label for="tel">شماره موبایل</label>
+        <input type="tel" name="tel" id="tel" pattern="^09 \d[0-9]{11}" required>
+        </div>
+        <div id="g">
+        <label for="code"> کدملی</label>
+        <input type="text" name="code" id="code" pattern="\d{10}" required>
+        </div>
+        <div id="h">
+        <label for="password">رمز عبور</label>
+        <input type="password" name="password" id="password" pattern="[A-Za-z0-9]{8-12}" required>
+        </div>
+        <div id="i">
+        <label for="repassword"> تکرار رمز عبور </label>
+        <input type="password" name="repassword" id="repassword" pattern="[A-Za-z0-9]{8-12}" required>
+        </div>
+        <div id="j">
+        <label for="submit"> ثبت نام</label>
+        <input type="submit" name="submit" id="submit" value="ثبت نام">
+        </div>
+        <div id="k">
+        <label for="checkbox"> پذیرش قوانین</label>
+        <input type="checkbox" name="checkbox" id="checkbox" required>
+        </div>
+    </form>
+    </body>
+</html>
